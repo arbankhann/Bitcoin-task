@@ -1,1 +1,1 @@
-this is local
+this is local demo project
